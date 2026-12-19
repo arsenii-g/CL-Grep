@@ -1,1 +1,1 @@
-/home/arseniig/Documents/CLI_project/CL-Grep/minigrep/target/debug/minigrep: /home/arseniig/Documents/CLI_project/CL-Grep/minigrep/src/main.rs
+/home/arseniig/Documents/CLI_project/CL-Grep/minigrep/target/debug/minigrep: /home/arseniig/Documents/CLI_project/CL-Grep/minigrep/src/lib.rs /home/arseniig/Documents/CLI_project/CL-Grep/minigrep/src/main.rs
